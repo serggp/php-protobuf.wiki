@@ -1,14 +1,13 @@
 pbdata.proto
+
 	syntax = "proto2";
 	package pbdata;
-
 	message ValueType {
 		optional int32 int_type =1;
 		optional int64 long_type = 2;
 		optional float float_type = 3;
 		optional string string_type =4;
 	}
-
 	message Log {
 		required int64 log_timestamp =1;
 		optional string ip = 2;
